@@ -8,7 +8,9 @@ image validation, deterministic task routing, pretrained vision models, and
 auditable evidence. It is designed for rapid exploration of optical,
 multispectral, SAR, and other satellite imagery.
 
-[**Launch the live application**](https://satqueryai-thxxxn.streamlit.app/)
+[**Open the hosted sample-only workbench**](https://tharun-satquery-demo.onrender.com/)
+
+The hosted Render demo uses the separate [`portfolio-sample-demo` branch](https://github.com/Tharun-111/satquery.ai/tree/portfolio-sample-demo) and built-in synthetic images. Image uploads, free-text queries and pretrained-model downloads are disabled in that public showcase. The full local application described below is on this default branch; it is not the hosted sample-only deployment.
 
 ## Features
 
